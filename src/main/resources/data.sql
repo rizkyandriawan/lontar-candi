@@ -1,0 +1,3 @@
+-- Seed data is created via /setup page and the application itself.
+-- This file is intentionally minimal for SQLite compatibility.
+-- Run the app, visit /setup to create admin, then use the dashboard to create content.
